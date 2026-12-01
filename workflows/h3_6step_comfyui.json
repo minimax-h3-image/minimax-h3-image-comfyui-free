@@ -1,0 +1,9 @@
+{
+  "model": "MiniMax-H3-Image",
+  "dit_params": "33.1B",
+  "text_encoder": "Qwen3-VL-32B-L50",
+  "steps": 6,
+  "cfg": 1.0,
+  "max_references": 16,
+  "tiled_vae": true
+}
